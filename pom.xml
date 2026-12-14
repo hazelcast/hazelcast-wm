@@ -421,7 +421,7 @@
             <artifactId>hazelcast</artifactId>
             <scope>test</scope>
             <version>${hazelcast.version}</version>
-            <classifier>tests</classifier>
+            <type>test-jar</type>
         </dependency>
         <dependency>
             <groupId>org.apache.httpcomponents</groupId>
